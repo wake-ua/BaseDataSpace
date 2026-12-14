@@ -1,6 +1,8 @@
-# *HELEADE/Base Data Space*
+# *HELEADE*
 
-> Base Data Space for the Heleade project
+
+
+ Base DataSpace for the **Heleade** project
 
 ---
 
@@ -33,6 +35,8 @@ This research project is supported by:
 - **Program or grant:** CONVOCATORIA DE AYUDAS PROGRAMA DE ESPACIOS DE DATOS SECTORIALES PARA LA TRANSFORMACIÓN DIGITAL DE LOS SECTORES PRODUCTIVOS ESTRATÉGICOS MEDIANTE LA CREACIÓN DE DEMOSTRADORES Y CASOS DE USO DE ESPACIOS DE COMPARTICIÓN DE DATOS
 - **Project code/reference:** TSI-100121-2024-24
 - **Duration:** [01/11/2024 – 31/12/2025] 
+
+![Financiado por la Unión Europea - NextGenerationEU · Plan de Recuperación, Transformación y Resiliencia](docs/images/banner-nextgeneration.png)
 
 ---
 
